@@ -42,7 +42,7 @@ Run in _command prompt_ (press Win-R,  type `cmd`, press Enter):
     > git clone http://github.com/gmarik/vundle .vim/vundle.git
     > gvim _vimrc
 
-Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle)
+Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md)
 
 [Vundle]:http://github.com/gmarik/vundle
 [Vundle v0.8]:http://github.com/gmarik/vundle/tag/0.8/
