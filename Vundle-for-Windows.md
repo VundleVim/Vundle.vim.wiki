@@ -36,7 +36,7 @@ to verify all good, run:
 
 ## Vundle on Windows
 
-Run in `command prompt`(press Win-R,  type `cmd`, press Enter):
+Run in _command prompt_ (press Win-R,  type `cmd`, press Enter):
 
     > cd %USERPROFILE%
     > git clone http://github.com/gmarik/vundle .vim/vundle.git
