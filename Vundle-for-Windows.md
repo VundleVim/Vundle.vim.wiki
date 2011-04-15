@@ -12,7 +12,7 @@ Thanks to [msysgit] installation is trivial:
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
     ![add git to PATH](http://bit.ly/hCHzHM)
 
-After installation try running `git --version` within _windows command prompt_ to make sure all good:
+After installation try running `git --version` within _command prompt_ (press Win-R,  type `cmd`, press Enter) to make sure all good:
 
     C:\> git --version
     git version 1.7.4.msysgit.0
@@ -36,7 +36,7 @@ to verify all good, run:
 
 ## Vundle on Windows
 
-Run in _command prompt_ (press Win-R,  type `cmd`, press Enter):
+Run in _command prompt_:
 
     > cd %USERPROFILE%
     > git clone http://github.com/gmarik/vundle .vim/vundle.git
