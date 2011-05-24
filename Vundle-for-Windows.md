@@ -10,7 +10,7 @@ Thanks to [msysgit] installation is trivial:
 2. run downloaded installer and follow instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
-    ![add git to PATH](http://bit.ly/hCHzHM)
+    ![add git to PATH](https://lh6.googleusercontent.com/_SriKiRB4s00/TaJ0MBL7HwI/AAAAAAAAHN0/THGn03fvNkg/msysgit.png)
 
 After installation try running `git --version` within _command prompt_ (press Win-R,  type `cmd`, press Enter) to make sure all good:
 
