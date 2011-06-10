@@ -19,6 +19,11 @@
 
     **A** [Fix your Chicken or Egg dilemma](http://gmarik.info/blog/2011/05/17/chicken-or-egg-dilemma)
 
+-   **Q** how do i disable indentation set by plugins?
+   
+    **A** make sure you use `filetype plugin on` instead `filetype plugin indent on`
+ 
+
 ### Vundle On OSX
 
 -   **Q** Why does vim exit with an error? 
