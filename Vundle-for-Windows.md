@@ -19,9 +19,9 @@ After installation try running `git --version` within _command prompt_ (press Wi
 
 ### Curl on Windows
 
-Is easy as [Curl] is bundled with [msysgit]!
+Installing Curl on Windows is easy as [Curl] is bundled with [msysgit]!
 But before it can be used with [Vundle] it's required make `curl` run in _command prompt_.
-The easies way is to create `curl.cmd` with [this content](https://gist.github.com/912993)
+The easiest way is to create `curl.cmd` with [this content](https://gist.github.com/912993)
 
 <script src="https://gist.github.com/912993.js"></script>
 
