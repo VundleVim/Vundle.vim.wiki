@@ -22,7 +22,16 @@
 -   **Q** how do i disable indentation set by plugins?
    
     **A** make sure you use `filetype plugin on` instead `filetype plugin indent on`
- 
+
+-   **Q** getting this error
+
+    ```
+    Cloning into /root/zuo/.vim/bundle/The-NERD-tree...
+    error: SSL certificate problem, verify that the CA cert is OK. Details:
+    error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed while accessing    https://github.com/vim-scripts/The-NERD-tree.git/info/refs
+    ```
+
+    **A**  add `let $GIT_SSL_NO_VERIFY = 'true'` to your `.vimrc`.
 
 ### Vundle On OSX
 
