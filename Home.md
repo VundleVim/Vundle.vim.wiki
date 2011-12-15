@@ -35,7 +35,7 @@
 
 -   **Q** seems like Vundle cannot find colorscheme I just installed 
 
-    **A** make sure `colorscheme my_awesome_colorscheme` follows the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/120) for details.  
+    **A** make sure `colorscheme my_awesome_colorscheme` follows the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
 
 ### Vundle On OSX
 
