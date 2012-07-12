@@ -58,6 +58,17 @@ Run in the _command prompt_:
 
 Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md)
 
+## Issues
+
+    Bundle 'rstacruz/sparkup', {'rtp': 'vim/'} 
+Note the `vim/` part. The trailing slash causes Vim on windows to not load the plugin and may affect others.
+Fix is simple, change it to: 
+
+    Bundle 'rstacruz/sparkup', {'rtp': 'vim'} 
+
+see [#193](https://github.com/gmarik/vundle/issues/193) for more details
+
+
 [Vundle]:http://github.com/gmarik/vundle
 [Vundle v0.8]:http://github.com/gmarik/vundle/tag/0.8/
 [Git]:http://git-scm.com
