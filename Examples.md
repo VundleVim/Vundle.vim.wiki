@@ -1,7 +1,7 @@
-
    * [gmarik's vimrc](https://github.com/gmarik/vimfiles/blob/1f4f26d42f54443f1158e0009746a56b9a28b053/vimrc#L136)
    * [mutewinter's Vim Config of Champions](https://github.com/mutewinter/dot_vim)
    * [vimified - Ultimate, kick-ass VIM configuration on top of Vundle](https://github.com/zaiste/vimified)
-
+   * [ivim - Vim Distribution of Xiaoou Zhang Using Vundle](https://github.com/kepbod/ivim)
+   
    If you have an interesting example, feel free to add link to your config. 
 
