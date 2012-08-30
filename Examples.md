@@ -2,6 +2,7 @@
    * [mutewinter's Vim Config of Champions](https://github.com/mutewinter/dot_vim)
    * [vimified - Ultimate, kick-ass VIM configuration on top of Vundle](https://github.com/zaiste/vimified)
    * [ivim - Vim Distribution of Xiaoou Zhang Using Vundle](https://github.com/kepbod/ivim)
+   * [aaronjensen's Vim Config with simple setup script](https://github.com/aaronjensen/vimfiles)
    
    If you have an interesting example, feel free to add link to your config. 
 
