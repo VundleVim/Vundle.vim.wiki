@@ -2,9 +2,9 @@
 
 ## FAQ
 
--   **Q** Why am I asked for username/password?
+-   **Q:** Why am I asked for username/password?
 
-    **A** This is an occurrence of an invalid repository name being used with `Bundle`, which then attempts to clone a nonexistent repo:
+    **A:** This is an occurrence of an invalid repository name being used with `Bundle`, which then attempts to clone a nonexistent repo:
 
     ```
     git clone http://github.com/gmarik/non_existin_repo
@@ -14,34 +14,45 @@
     fatal: Authentication failed
     ```
 
+-   **Q:** My configuration is bundle-dependent, so installing plugins for the first time in a fresh configuration produces errors. How can I fix that?
 
--   **Q** My configuration is bundle dependant, so installing plugins for the first time in a fresh configuration produces errors. How can I fix that?
+    **A:** [Fix your Chicken or Egg dilemma](http://gmarik.info/blog/2011/05/17/chicken-or-egg-dilemma)
 
-    **A** [Fix your Chicken or Egg dilemma](http://gmarik.info/blog/2011/05/17/chicken-or-egg-dilemma)
-
--   **Q** How do I disable indentation set by plugins?
+-   **Q:** How do I disable indentation set by plugins?
    
-    **A** Use `filetype plugin on` instead of `filetype plugin indent on`.
+    **A:** Use `filetype plugin on` instead of `filetype plugin indent on`.
 
--   **Q** I am getting the following error:
+-   **Q:** With a default shell other than sh or bash (e.g., fish), errors result when running `BundleInstall!`. Is there a way to fix this?
+
+    **A:** Even if you manually switch to sh or bash from a different shell, the errors will continue if the `SHELL` environment variable is not set to that shell. This can be rectified by setting `SHELL` to sh or bash before running `BundleInstall!`. For the fish shell, initial installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
+
+    ```fish
+    function updatevim
+        set SHELL (which sh)
+        vim +BundleInstall! +BundleClean +qall
+        set SHELL (which fish)
+    end
+    ```
+
+-   **Q:** I am getting the following error:
 
     ```
     Cloning into /root/zuo/.vim/bundle/The-NERD-tree...
     error: SSL certificate problem, verify that the CA cert is OK. Details:
-    error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed while accessing    https://github.com/vim-scripts/The-NERD-tree.git/info/refs
+    error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed while accessing https://github.com/vim-scripts/The-NERD-tree.git/info/refs
     ```
 
-    **A**  Add `let $GIT_SSL_NO_VERIFY = 'true'` to your `.vimrc`.
+    **A:**  Add `let $GIT_SSL_NO_VERIFY = 'true'` to your `.vimrc`.
 
--   **Q** It seems like Vundle cannot find the colorscheme I just installed.
+-   **Q:** It seems like Vundle cannot find the color scheme I just installed.
 
-    **A** Make sure `colorscheme my_awesome_colorscheme` is called AFTER the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
+    **A:** Make sure `colorscheme my_awesome_colorscheme` is called **after** the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
 
-### Vundle On OSX
+### Vundle on Mac OS X
 
--   **Q** Why does vim exit with an error? 
+-   **Q:** Why does vim exit with an error? 
 
-    **A** Using `filetype off` with stock OSX `vim` (located at `/usr/bin/vim`) causes vim to exit with a non-zero error code [in completely valid cases](https://github.com/gmarik/vundle/pull/53). The workaround is to enable filetype before disabling it, like this:
+    **A:** Using `filetype off` with stock OS X `vim` (located at `/usr/bin/vim`) causes vim to exit with a non-zero error code [in completely valid cases](https://github.com/gmarik/vundle/pull/53). The workaround is to enable filetype before disabling it, like this:
     
         filetype on
         filetype off
