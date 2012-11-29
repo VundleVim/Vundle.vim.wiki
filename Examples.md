@@ -3,6 +3,6 @@
    * [vimified - Ultimate, kick-ass VIM configuration on top of Vundle](https://github.com/zaiste/vimified)
    * [ivim - Vim Distribution of Xiao-Ou Zhang Using Vundle](https://github.com/kepbod/ivim)
    * [aaronjensen's Vim Config with simple setup script](https://github.com/aaronjensen/vimfiles)
+   * [fisa-vim-config](https://github.com/fisadev/fisa-vim-config) - lot of python, autocompletition, fuzzy finder, class browser, debugger, ...
    
    If you have an interesting example, feel free to add link to your config. 
-
