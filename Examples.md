@@ -4,5 +4,6 @@
    * [ivim - Vim Distribution of Xiao-Ou Zhang Using Vundle](https://github.com/kepbod/ivim)
    * [aaronjensen's Vim Config with simple setup script](https://github.com/aaronjensen/vimfiles)
    * [fisa-vim-config](https://github.com/fisadev/fisa-vim-config) - lot of python, autocompletition, fuzzy finder, class browser, debugger, ...
+   * [moshen's vim config](https://github.com/moshen/vimconfig) - relatively simple vundle config with a more robust setup script
    
    If you have an interesting example, feel free to add link to your config. 
