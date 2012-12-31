@@ -24,7 +24,7 @@
 
 -   **Q:** With a default shell other than sh or bash (e.g., fish), errors result when running `BundleInstall!`. Is there a way to fix this?
 
-    **A:** Even if you manually switch to sh or bash from a different shell, the errors will continue if the `SHELL` environment variable is not set to that shell. This can be rectified by setting `SHELL` to sh or bash before running `BundleInstall!`. For the fish shell, initial installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
+    **A:** Vim will throw an error when running `BundleInstall!` if the default shell is not POSIX-compliant. Even if you manually switch to sh or bash from a different shell, the errors will continue if vim is not explicitly told to use sh or bash. This can be rectified by either: (1) adding `set shell=bash` to your `.vimrc`, or (2) setting the `SHELL` environment variable to sh or bash before running `BundleInstall!`. If using the latter technique with the fish shell, initial Vundle installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
 
     ```fish
     function updatevim
