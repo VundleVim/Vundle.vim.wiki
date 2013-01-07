@@ -5,5 +5,6 @@
    * [aaronjensen's Vim Config with simple setup script](https://github.com/aaronjensen/vimfiles)
    * [fisa-vim-config](https://github.com/fisadev/fisa-vim-config) - lot of python, autocompletition, fuzzy finder, class browser, debugger, ...
    * [moshen's vim config](https://github.com/moshen/vimconfig) - relatively simple vundle config with a more robust setup script
+   * [dd-vim DD Vim Configuration](https://github.com/ddellaquila/dd-vim) - a good starting point to make your own Vim configuration
    
    If you have an interesting example, feel free to add link to your config. 
