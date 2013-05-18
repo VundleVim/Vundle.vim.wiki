@@ -53,7 +53,7 @@ to verify all good, run:
 Run in the _command prompt_:
 
     > cd %USERPROFILE%
-    > git clone http://github.com/gmarik/vundle.git .vim/bundle/vundle
+    > git clone http://github.com/gmarik/vundle.git vimfiles/bundle/vundle
     > gvim _vimrc
 
 Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md)
