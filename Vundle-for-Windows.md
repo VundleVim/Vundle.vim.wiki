@@ -56,7 +56,9 @@ Run in the _command prompt_:
     > git clone http://github.com/gmarik/vundle.git vimfiles/bundle/vundle
     > gvim _vimrc
 
-Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md)
+Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md) with this modification  :
+
+    set rtp+=$HOME/vimfiles/bundle/vundle/
 
 ## Trailing Slash issue
 
