@@ -53,7 +53,7 @@ to verify all good, run:
 Run in the _command prompt_:
 
     > cd %USERPROFILE%
-    > git clone http://github.com/gmarik/vundle.git vimfiles/bundle/vundle
+    > git clone https://github.com/gmarik/vundle.git vimfiles/bundle/vundle
     > gvim _vimrc
 
 Then follow the steps 2 and 3 of the [Quick start](https://github.com/gmarik/vundle/blob/master/README.md)
@@ -68,8 +68,8 @@ Fix is simple, change it to:
 see [#193](https://github.com/gmarik/vundle/issues/193) for more details
 
 
-[Vundle]:http://github.com/gmarik/vundle
-[Vundle v0.8]:http://github.com/gmarik/vundle/tag/0.8/
+[Vundle]:https://github.com/gmarik/vundle
+[Vundle v0.8]:https://github.com/gmarik/vundle/tag/0.8/
 [Git]:http://git-scm.com
 [Curl]:http://curl.haxx.se
 [msysgit]:http://code.google.com/p/msysgit
