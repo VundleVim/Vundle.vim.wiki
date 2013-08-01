@@ -12,4 +12,5 @@
    * [Auto Installing Vundle From Your Vimrc](http://www.erikzaadi.com/2012/03/19/auto-installing-vundle-from-your-vimrc/)
    * [spf13-vim](https://github.com/spf13/spf13-vim)
    * [yann2192's vimrc](https://gist.github.com/yann2192/6009071) - Special config for python and go.
+
    If you have an interesting example, feel free to add link to your config. 
