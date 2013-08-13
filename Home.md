@@ -48,6 +48,10 @@
 
     **A:** Make sure `colorscheme my_awesome_colorscheme` is called **after** the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
 
+     **Q:** how do I make vundle install plugin to another path?
+
+     **A:** pass custom path as an argument, like : `call vundle#rc("~/a/nother/path")`
+
 ### Vundle on Mac OS X
 
 -   **Q:** Why does vim exit with an error? 
