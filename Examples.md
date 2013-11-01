@@ -1,3 +1,4 @@
+   * [mcandre's vimrc](https://github.com/mcandre/dotfiles/blob/master/.vimrc), with `g:vundle_default_git_proto` set to `'git'`, for BusyBox / Android compatibility.
    * [gmarik's vimrc](https://github.com/gmarik/vimfiles/blob/1f4f26d42f54443f1158e0009746a56b9a28b053/vimrc#L136)
    * [mutewinter's Vim Config of Champions](https://github.com/mutewinter/dot_vim)
    * [vimified - Ultimate, kick-ass VIM configuration on top of Vundle](https://github.com/zaiste/vimified)
