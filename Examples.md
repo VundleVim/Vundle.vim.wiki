@@ -14,6 +14,6 @@
    * [spf13-vim](https://github.com/spf13/spf13-vim)
    * [yann2192's vimrc](https://gist.github.com/yann2192/6009071) - Special config for python and go.
    * [Rory O’Kane’s `vimrc`](https://github.com/roryokane/dotvim/blob/master/vimrc#L27)
-   * [nickaigi's vimrc](https://github.com/nickaigi/config/blob/master/.vimrc#L12)
+   * [nickaigi's vimrc](https://github.com/nickaigi/config/blob/master/.vimrc#L12) - Beginners vimrc, heavily biased for python development
 
 If you have an interesting example, feel free to add a link to your config.
