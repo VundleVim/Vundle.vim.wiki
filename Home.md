@@ -1,4 +1,3 @@
-
 # Vundle Wiki
 
 ## FAQ
@@ -56,6 +55,22 @@ error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify faile
 #### How do I make vundle install plugin to another path?
 
 **A:** pass custom path as an argument, like : `call vundle#rc("~/a/nother/path")`
+
+#### How do I fix E303: Unable to open swap file... ?
+
+**A:** This error occurs because Vim is trying to create a swap file for the file you are editing. By default, Vim usually tries to create the swap file in the directory of the file. If you are a limited user or editing files in directories you have no permission to write in you will get this error. 
+
+The easiest fix is to append to your vimrc file the following line, that tells vim a place where it can create swap files. 
+```
+set directory=.,/path/vim/can/write/to
+```
+
+On Windows in particular, you can tell Vim to write to the AppData user folder with:
+```
+set directory=.,$TEMP
+```
+
+To read up more on the swap file, see `:help swap`. If you don't want the feature, you can put `set noswapfile` in your vimrc to disable.
 
 ### Vundle on Mac OS X
 
