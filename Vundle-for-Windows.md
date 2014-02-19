@@ -81,7 +81,7 @@ let path='~/vimfiles/bundle'
 call vundle#rc(path)
 ```
 
-Now return to the [quick start] and follow steps 4 and 5 to continue using [Vundle]. If you run into any problems, see the [FAQ].
+Now return to the [quick start] and follow step 4 to continue using [Vundle]. If you run into any problems, see the [FAQ].
 
 ## Trailing slash issue
 
