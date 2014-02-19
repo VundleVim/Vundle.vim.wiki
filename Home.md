@@ -1,10 +1,25 @@
-# Vundle Wiki
+## Index
 
-## FAQ
+| [General Problems](#faq) | [General Problems](#faq) | 
+| :----------------------: | :----------------------: |
+| [Why am I asked for username/password?](#faq1) | [Without my plugins, Vim spits out errors...](#faq2) |
+| [How do I stop plugins changing indentation?](#faq3) | [I don't use a POSIX Shell (i.e. Bash/Sh)](#faq4) |  
+| [Can't verify Git SSL](#faq5) | [Vundle can't find my plugin/colorscheme](#faq6) |
+| [How do I set the path Vundle installs plugins to?](#faq7) | [Swap File Can't Be Created](#faq8) |
 
+| [Mac OSX Problems](#mac) | [Windows Problems](#win) |
+| :----------------------: | :----------------------: |
+| [Why does Vim exit with an error?](#mac1) |  [Use Cygwin/DOS Line Ending Problems](#win1)
+
+### [My Problem Isn't Here](#issue)
+
+<a name="faq"/>
+## General Problems
+
+<a name="faq1"/>
 #### Why am I asked for username/password?
 
-This is an occurrence of an invalid repository name being used with `Bundle`, which then attempts to clone a nonexistent repo:
+This happens when an invalid repository name is used with the `Bundle` command. Vundle then tries to fetch a repository from GitHub that doesn't exist and fails. Example output:
 
 ```
 git clone http://github.com/gmarik/non_existin_repo
@@ -14,21 +29,29 @@ Password:
 fatal: Authentication failed
 ```
 
-#### My configuration is bundle-dependent, 
+To fix this check for a typo in the Bundle line, that is usually the problem. Also consult the documentation to ensure you are using the right method (i.e. the format of the URL is correct).
 
-so installing plugins for the first time in a fresh configuration produces errors. How can I fix that?
+<a name="faq2"/>
+#### Without my plugins, Vim spits out errors...
 
-**A:** [Fix your Chicken or Egg dilemma](http://gmarik.info/blog/2011/05/17/chicken-or-egg-dilemma)
+This happens because your `.vimrc` is attempting to call functions or use colorschemes that haven't been loaded and put on the runtime path. One way to fix this for first time installation is provided [here](http://gmarik.info/blog/2011/05/17/chicken-or-egg-dilemma).
 
-#### How do I disable indentation set by plugins?
-   
-**A:** Use `filetype plugin on` instead of `filetype plugin indent on`.
+<a name="faq3"/>
+#### How do I stop plugins changing indentation?
 
-#### With a default shell other than sh or bash 
+Use `filetype plugin on` instead of `filetype plugin indent on` in your `.vimrc`.
 
-(e.g., fish), errors result when running `BundleInstall!`. Is there a way to fix this?
+<a name="faq4"/>
+#### I don't use a POSIX Shell (i.e. Bash/Sh)
 
-**A:** Vim will throw an error when running `BundleInstall!` if the default shell is not POSIX-compliant. Even if you manually switch to sh or bash from a different shell, the errors will continue if vim is not explicitly told to use sh or bash. The best way to rectify this is to: (1) add `set shell=bash` to your `.vimrc`, and (2) set the `SHELL` environment variable to sh or bash before running `BundleInstall!`. If using the fish shell, initial Vundle installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
+For example, you use fish and errors result when running `BundleInstall!`.
+
+Vim will throw an error when running `BundleInstall!` if the default shell is not POSIX-compliant. Even if you manually switch to sh or bash from a different shell, the errors will continue if vim is not explicitly told to use sh or bash. The best way to rectify this is to: 
+
+1. Add `set shell=bash` to your `.vimrc`.
+2. Set the `SHELL` environment variable to sh or bash before running `BundleInstall!`. 
+
+If using the fish shell, initial Vundle installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
 
 ```fish
 function updatevim
@@ -38,7 +61,10 @@ function updatevim
 end
 ```
 
-#### I am getting the following error:
+<a name="faq5"/>
+#### Can't verify Git SSL
+
+I am getting the following error when using Git.
 
 ```
 Cloning into /root/zuo/.vim/bundle/The-NERD-tree...
@@ -46,21 +72,35 @@ error: SSL certificate problem, verify that the CA cert is OK. Details:
 error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed while accessing https://github.com/vim-scripts/The-NERD-tree.git/info/refs
 ```
 
-**A:**  Add `let $GIT_SSL_NO_VERIFY = 'true'` to your `.vimrc`.
+To fix this add `let $GIT_SSL_NO_VERIFY = 'true'` to your `.vimrc`.
 
-#### It seems like Vundle cannot find the color scheme I just installed.
+<a name="faq6"/>
+#### Vundle can't find my plugin/colorscheme
 
-**A:** Make sure `colorscheme my_awesome_colorscheme` is called **after** the `Bundle 'my_awesome_colorscheme'` command. See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
+The order of lines matters. For you to use anything managed by Vundle, the `Bundle repo` line must appear before invoking a plugins functions. The easiest way to solve this is to place all Bundle commands at the top of your `.vimrc` before any function/option settings.
 
-#### How do I make vundle install plugin to another path?
+For example, say I want to use the molokai colorscheme.
+```vim
+" Bundle line always first.
+Bundle 'tomasr/molokai'
+colorscheme molokai
+```
 
-**A:** pass custom path as an argument, like : `call vundle#rc("~/a/nother/path")`
+See [#119](https://github.com/gmarik/vundle/issues/119) for details.  
 
+<a name="faq7"/>
+#### How do I set the path Vundle installs plugins to?
+
+Pass a custom path as an argument to the init call.
+On UNIX: `call vundle#rc("~/a/nother/path")`.
+For Windows: `call vundle#rc("/placeholder/path")`.
+
+<a name="faq8"/>
 #### How do I fix E303: Unable to open swap file... ?
 
-**A:** This error occurs because Vim is trying to create a swap file for the file you are editing. By default, Vim usually tries to create the swap file in the directory of the file. If you are a limited user or editing files in directories you have no permission to write in you will get this error. 
+This error occurs because Vim is trying to create a swap file for the file you are editing. By default, Vim usually tries to create the swap file in the directory of the file. If you are a limited user or editing files in directories you have no permission to write in you will get this error. 
 
-The easiest fix is to append to your vimrc file the following line, that tells vim a place where it can create swap files. 
+The easiest fix is to append to your `.vimrc` the following line. Vim tries the paths from left to right. This line tells Vim to try the current directory, else try /path/vim/can/write/to.
 ```
 set directory=.,/path/vim/can/write/to
 ```
@@ -70,17 +110,38 @@ On Windows in particular, you can tell Vim to write to the AppData user folder w
 set directory=.,$TEMP
 ```
 
-To read up more on the swap file, see `:help swap`. If you don't want the feature, you can put `set noswapfile` in your vimrc to disable.
+To read up more on the swap file, see `:help swap`. If you don't want the feature, you can put `set noswapfile` in your `.vimrc` to disable.
 
-### Vundle on Mac OS X
+<a name="mac"/>
+## Mac OSX Problems
 
+<a name="mac1"/>
 #### Why does vim exit with an error? 
 
-**A:** Using `filetype off` with stock OS X `vim` (located at `/usr/bin/vim`) causes vim to exit with a non-zero error code [in completely valid cases](https://github.com/gmarik/vundle/pull/53). The workaround is to enable filetype before disabling it, like this:
+Using `filetype off` with stock OS X `vim` (located at `/usr/bin/vim`) causes vim to exit with a non-zero error code [in completely valid cases](https://github.com/gmarik/vundle/pull/53). The workaround is to enable filetype before disabling it, like this:
     
-        filetype on
-        filetype off
-  
-        "... your configuration goes here
-    
-### [[Vundle-for-Windows]]
+```
+filetype on
+filetype off
+
+"... your configuration goes here
+```    
+
+<a name="win"/>
+## Windows Problems
+
+<a name="win1"/>
+### Use Cygwin/DOS Line Ending Problems
+This problem occurs in several circumstances. Firstly, Cygwin by default insists on checking out repositories with Windows Line Endings (CRLF) instead of Unix ones (LF). This usually causes trouble for Vim/Bash files in the repositories. Secondly, it is possible a developer has by accident or intentionally committed the wrong line endings. In either case, we can set global git configuration to fix this. The following commands should be executed at your git prompt. They will disable the conversion of line endings to native, and attempt to safely convert to Unix line endings. To see more on these options, see the [relevant documentation](http://git-scm.com/docs/git-config).
+
+```
+git config --global core.autocrlf false
+git config --global core.safecrlf true
+git config --global core.eol lf
+```
+
+<a name="issue"/>
+## My Problem Isn't Here
+
+Before posting an issue, please search the repository using keywords relevant to your issue. If you find an old issue and it has the solution, please use it. If your issue is similar but not identical, open a new issue and we'll deal with figuring out if it is indeed a duplicate. Thank you for your patience.
+
