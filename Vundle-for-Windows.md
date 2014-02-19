@@ -14,8 +14,10 @@ Thanks to [msysgit] installation is trivial:
 
 After installation try running `git --version` within _command prompt_ (press Win-R,  type `cmd`, press Enter) to make sure all good:
 
-    C:\> git --version
-    git version 1.7.4.msysgit.0
+```
+C:\> git --version
+git version 1.7.4.msysgit.0
+```
 
 ### Curl on Windows
 
@@ -23,40 +25,63 @@ Installing Curl on Windows is easy as [Curl] is bundled with [msysgit]!
 But before it can be used with [Vundle] it's required make `curl` run in _command prompt_.
 The easiest way is to create `curl.cmd` with [this content](https://gist.github.com/912993)
 
-    @rem Do not use "echo off" to not affect any child calls.
-    @setlocal
+```
+@rem Do not use "echo off" to not affect any child calls.
+@setlocal
 
-    @rem Get the abolute path to the parent directory, which is assumed to be the
-    @rem Git installation root.
-    @for /F "delims=" %%I in ("%~dp0..") do @set git_install_root=%%~fI
-    @set PATH=%git_install_root%\bin;%git_install_root%\mingw\bin;%PATH%
+@rem Get the abolute path to the parent directory, which is assumed to be the
+@rem Git installation root.
+@for /F "delims=" %%I in ("%~dp0..") do @set git_install_root=%%~fI
+@set PATH=%git_install_root%\bin;%git_install_root%\mingw\bin;%PATH%
 
-    @if not exist "%HOME%" @set HOME=%HOMEDRIVE%%HOMEPATH%
-    @if not exist "%HOME%" @set HOME=%USERPROFILE%
+@if not exist "%HOME%" @set HOME=%HOMEDRIVE%%HOMEPATH%
+@if not exist "%HOME%" @set HOME=%USERPROFILE%
 
-    @curl.exe %*
-
-
-
+@curl.exe %*
+```
 
 And copy it to `C:\Program Files\Git\cmd\curl.cmd`, assuming [msysgit] was installed to `c:\Program Files\Git`
 
 to verify all good, run:
 
-    C:\> curl --version
-    curl 7.21.1 (i686-pc-mingw32) libcurl/7.21.1 OpenSSL/0.9.8k zlib/1.2.3
-    Protocols: dict file ftp ftps http https imap imaps ldap ldaps pop3 pop3s rtsp smtp smtps telnet tftp
-    Features: Largefile NTLM SSL SSPI libz
+```
+C:\> curl --version
+curl 7.21.1 (i686-pc-mingw32) libcurl/7.21.1 OpenSSL/0.9.8k zlib/1.2.3
+Protocols: dict file ftp ftps http https imap imaps ldap ldaps pop3 pop3s rtsp smtp smtps telnet tftp
+Features: Largefile NTLM SSL SSPI libz
+```
 
 ## Vundle on Windows
 
-Run in the _command prompt_:
+### Different File Names
 
-    > cd %USERPROFILE%
-    > git clone https://github.com/gmarik/vundle.git vimfiles/bundle/vundle
-    > gvim _vimrc
+By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`. Since this isn't standard on Windows (you would have to enable hidden files) an alternative is to use _ files. That means instead of having a `.vimrc` file it will be a `_vimrc` in your home. Instead of `.vim`, we usually use a folder called `vimfiles`.
 
-Then follow steps 2 and 3 of the [quick start](https://github.com/gmarik/vundle/blob/master/README.md#quick-start).
+To make these changes, open the cmd prompt or msysgit bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
+
+```
+cd %USERPROFILE%
+git clone https://github.com/gmarik/vundle.git vimfiles/bundle/vundle
+gvim _vimrc
+```
+
+### Edit The Config For Windows
+From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file. Importantly, you must change the text below...
+
+```
+set rtp+=~/.vim/bundle/vundle/
+call vundle#rc()
+```
+
+into
+
+```
+set rtp+=~/vimfiles/bundle/vundle/
+let path='~/vimfiles/bundle'
+call vundle#rc(path)
+```
+
+Now return to the [quick start] and follow steps 4 and 5 to continue using [Vundle]. If you run into any problems, see the [FAQ].
 
 ## Trailing slash issue
 
@@ -69,7 +94,8 @@ See [#193](https://github.com/gmarik/vundle/issues/193) for more details.
 
 
 [Vundle]:https://github.com/gmarik/vundle
-[Vundle v0.8]:https://github.com/gmarik/vundle/tag/0.8/
+[FAQ]:https://github.com/gmarik/vundle/wiki
+[quick start]:https://github.com/gmarik/Vundle.vim#quick-start
 [Git]:http://git-scm.com
 [Curl]:http://curl.haxx.se
 [msysgit]:http://code.google.com/p/msysgit
