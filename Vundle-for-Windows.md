@@ -68,14 +68,14 @@ gvim _vimrc
 ### Edit The Config For Windows
 From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file. Importantly, you must change the text below...
 
-```
+```vim
 set rtp+=~/.vim/bundle/vundle/
 call vundle#rc()
 ```
 
 into
 
-```
+```vim
 set rtp+=~/vimfiles/bundle/vundle/
 let path='~/vimfiles/bundle'
 call vundle#rc(path)
