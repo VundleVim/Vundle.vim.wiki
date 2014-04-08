@@ -1,7 +1,7 @@
 **Important note: The ideas listed here are not officially supported.** Please do not open issues about them. If you are not willing to take that risk please stick to the usage described in the [documentation](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt).
 
 ## Vimrc for Windows & Linux
-For those who want just one vimrc file for Windows and Linux the following snippet may be useful. Win shell is a variable that will only be true if you are on Windows and using the cmd.exe shell. In general, when on Windows and using posix like shells (i.e. Cygwin or msysgit) I prefer to stay posix like directory .vim. Otherwise, if I'm using GVim or vim from cmd.exe use vimfiles so as not to need to see hidden files. 
+For those who want just one `vimrc` file for Windows and Linux the following snippet may be useful. Win shell is a variable that will only be true if you are on Windows and using the `cmd.exe` shell. In general, when on Windows and using posix like shells (i.e. Cygwin or msysgit) I prefer to stay posix like directory `.vim`. Otherwise, if I'm using GVim or vim from cmd.exe use `vimfiles` so as not to need to require hidden files. 
 ```vim
 let win_shell = (has('win32') || has('win64')) && &shellcmdflag =~ '/'
 let vimDir = win_shell ? '$HOME/vimfiles' : '$HOME/.vim'
