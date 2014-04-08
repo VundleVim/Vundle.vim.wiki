@@ -1,4 +1,14 @@
 **Important note: The ideas listed here are not officially supported.** Please do not open issues about them. If you are not willing to take that risk please stick to the usage described in the [documentation](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt).
+
+## Vimrc for Windows & Linux
+For those who want just one vimrc file for Windows and Linux the following snippet may be useful. Win shell is a variable that will only be true if you are on Windows and using the cmd.exe shell. In general, when on Windows and using posix like shells (i.e. Cygwin or msysgit) I prefer to stay posix like directory .vim. Otherwise, if I'm using GVim or vim from cmd.exe use vimfiles so as not to need to see hidden files. 
+```vim
+let win_shell = (has('win32') || has('win64')) && &shellcmdflag =~ '/'
+let vimDir = win_shell ? '$HOME/vimfiles' : '$HOME/.vim'
+let &runtimepath .= ',' . expand(vimDir . '/bundle/vundle')
+call vundle#rc(expand(vimDir . '/bundle'))
+```
+
 ## Installing plugins in different and non standard places
 The function `vundle#config#rc` can take one optional string argument to change the default prefix where all the plugins are installed (the default is `~/.vim/bundle`). This way to change the location of your plugins is documented in the [help file](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L78-L80) and the README. This method will affect the location of *all* plugins. There is also the `name` option which is manly designed to resolve name conflicts between plugins (see the relevant [help section](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L155-L167)).
 
