@@ -9,7 +9,8 @@
 
 | [Mac OSX Problems](#mac) | [Windows Problems](#win) |
 | :----------------------: | :----------------------: |
-| [Why does Vim exit with an error?](#mac1) |  [Use Cygwin/DOS Line Ending Problems](#win1)
+| [Why does Vim exit with an error?](#mac1) |  [Use Cygwin/DOS Line Ending Problems](#win1) |
+| |  [Vundle Doesn't Load All Of My Bundles...](#win2)  |
 
 ### [My Problem Isn't Here](#issue)
 
@@ -138,6 +139,13 @@ This problem occurs in several circumstances. Firstly, Cygwin by default insists
 git config --global core.autocrlf false
 git config --global core.safecrlf true
 git config --global core.eol lf
+```
+<a name="win2"/>
+### Vundle Doesn't Load All Of My Bundles...
+Until this bug is resolved (#430), this is a temporary note on how to fix. It seems to have something to do to initialization on Windows. It can be fixed by putting the following line after all Plugin calls in the `.vimrc`.
+
+```vim
+"call vundle#config#require(g:bundles)
 ```
 
 <a name="issue"/>
