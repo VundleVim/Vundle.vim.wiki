@@ -16,5 +16,6 @@
    * [Rory O’Kane’s `vimrc`](https://github.com/roryokane/dotvim/blob/master/vimrc#L27)
    * [nickaigi's vimrc](https://github.com/nickaigi/config/blob/master/.vimrc#L12) - Beginners vimrc, heavily biased for python development
    * [martyn/.vim](https://github.com/martyn/.vim) - A dvorak-based vim layout.  Includes plugins for ruby, clojure, go, and others.
+   * [lucascaton/vimfiles](https://github.com/lucascaton/vimfiles) - Plugins for Rails, Javascript and other things.
 
 If you have an interesting example, feel free to add a link to your config.
