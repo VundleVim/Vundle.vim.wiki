@@ -25,3 +25,14 @@ Plugin 'something', {'name': 'somwhere/subfolder/plug1'}
 Plugin 'something-else', {'name': '../../somewhere/outside/plug2'}
 ```
 Now Vundle will clone the plugin 'something' into `~/.vim/bundle/somewhere/subfolder/plug1` and the plugin 'something-else' into `~/somewhere/outside/plug2`. These two directories will be added to your `&runtimepath` in Vim so the plugins will be loaded automatically.
+
+## Updating Vundle/Plugins from command line or automatically
+In order to update Vundle.vim and all your plugins directly from the command line you can use a command like this:
+```sh
+vim -c VundleUpdate -c quitall
+```
+This command can also be put in a script or called via cron or however you want to get crazy. For automated updating it might be of use to also disable the viminfo:
+```sh
+vim -i NONE -c VundleUpdate -c quitall
+```
+And if you want you can even redirect the output and error messages to /dev/null (at least on Unix).
