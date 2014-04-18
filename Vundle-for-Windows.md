@@ -98,5 +98,5 @@ See [#193](https://github.com/gmarik/vundle/issues/193) for more details.
 [quick start]:https://github.com/gmarik/Vundle.vim#quick-start
 [Git]:http://git-scm.com
 [Curl]:http://curl.haxx.se
-[msysgit]:http://code.google.com/p/msysgit
-[msysgit installer]:http://code.google.com/p/msysgit/downloads/list
+[msysgit]:http://msysgit.github.io/
+[msysgit installer]:https://github.com/msysgit/msysgit/releases/download/Git-1.9.2-preview20140411/Git-1.9.2-preview20140411.exe
