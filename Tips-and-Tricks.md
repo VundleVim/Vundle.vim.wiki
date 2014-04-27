@@ -10,7 +10,7 @@ call vundle#rc(expand(vimDir . '/bundle'))
 ```
 
 ## Installing plugins in different and non standard places
-The function `vundle#config#rc` can take one optional string argument to change the default prefix where all the plugins are installed (the default is `~/.vim/bundle`). This way to change the location of your plugins is documented in the [help file](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L78-L80) and the README. This method will affect the location of *all* plugins. There is also the `name` option which is manly designed to resolve name conflicts between plugins (see the relevant [help section](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L155-L167)).
+The function `vundle#rc` can take one optional string argument to change the default prefix where all the plugins are installed (the default is `~/.vim/bundle`). This way to change the location of your plugins is documented in the [help file](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L78-L80) and the README. This method will affect the location of *all* plugins. There is also the `name` option which is manly designed to resolve name conflicts between plugins (see the relevant [help section](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L155-L167)).
 
 If you only want to have one or some plugins in a special location there are two other ways available. If your system supports it you can use symlinks. Just put any `Plugin 'something'` line in your vimrc and run `VundleUpdate`. The plugin will be installed to `~/.vim/bundle` (if you did not change the default location). Now just move this new plugin folder somewhere else and symlink it back into `~/.vim/bundle`. In a UNIX shell you can do it like this:
 ```shell
