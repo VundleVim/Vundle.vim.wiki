@@ -36,3 +36,10 @@ This command can also be put in a script or called via cron or however you want 
 vim -i NONE -c VundleUpdate -c quitall
 ```
 And if you want you can even redirect the output and error messages to /dev/null (at least on Unix).
+
+## Customizing signs in the installer window
+You can customize the signs used in the installer window of Vundle. To do so you have to put something like the following *after* the call to `vundle#rc` or `vundle#begin` in your vimrc file:
+```vim
+sign define Vu_error text=x texthl=Error
+```
+The signs which are defined by Vundle all start with "Vu_", you can see them all with the command `:sign list`. Also see `:h :sign` for more information.
