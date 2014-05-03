@@ -61,7 +61,7 @@ To make these changes, open the cmd prompt or msysgit bash and execute the follo
 
 ```
 cd %USERPROFILE%
-git clone https://github.com/gmarik/vundle.git vimfiles/bundle/vundle
+git clone https://github.com/gmarik/Vundle.vim.git vimfiles/bundle/Vundle.vim
 gvim _vimrc
 ```
 
@@ -69,16 +69,16 @@ gvim _vimrc
 From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file. Importantly, you must change the text below...
 
 ```vim
-set rtp+=~/.vim/bundle/vundle/
-call vundle#rc()
+set rtp+=~/.vim/bundle/Vundle.vim/
+call vundle#begin()
 ```
 
 into
 
 ```vim
-set rtp+=~/vimfiles/bundle/vundle/
+set rtp+=~/vimfiles/bundle/Vundle.vim/
 let path='~/vimfiles/bundle'
-call vundle#rc(path)
+call vundle#begin(path)
 ```
 
 Now return to the [quick start] and follow step 4 to continue using [Vundle]. If you run into any problems, see the [FAQ].
@@ -90,11 +90,11 @@ The fix is simple; change it to:
 
     Bundle 'rstacruz/sparkup', {'rtp': 'vim'} 
 
-See [#193](https://github.com/gmarik/vundle/issues/193) for more details.
+See [#193](https://github.com/gmarik/Vundle.vim/issues/193) for more details.
 
 
-[Vundle]:https://github.com/gmarik/vundle
-[FAQ]:https://github.com/gmarik/vundle/wiki
+[Vundle]:https://github.com/gmarik/Vundle.vim
+[FAQ]:https://github.com/gmarik/Vundle.vim/wiki
 [quick start]:https://github.com/gmarik/Vundle.vim#quick-start
 [Git]:http://git-scm.com
 [Curl]:http://curl.haxx.se
