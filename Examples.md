@@ -18,5 +18,6 @@
    * [martyn/.vim](https://github.com/martyn/.vim) - A dvorak-based vim layout.  Includes plugins for ruby, clojure, go, and others.
    * [lucascaton/vimfiles](https://github.com/lucascaton/vimfiles) - Plugins for Rails, Javascript and other things.
    * [justincampbell/.dotfiles](https://github.com/justincampbell/.dotfiles)
+   * [mengbo/splite.vim](https://github.com/mengbo/splite.vim) - Splite config into lots of small files, each file only config one plugin.
 
 If you have an interesting example, feel free to add a link to your config.
