@@ -19,5 +19,6 @@
    * [lucascaton/vimfiles](https://github.com/lucascaton/vimfiles) - Plugins for Rails, Javascript and other things.
    * [justincampbell/.dotfiles](https://github.com/justincampbell/.dotfiles)
    * [mengbo/splite.vim](https://github.com/mengbo/splite.vim) - Splite config into lots of small files, each file only config one plugin.
+   * [krisleech/turbo-vim](https://github.com/krisleech/turbo-vim/blob/master/bundles.vim) - Example of latest Vundle syntax, with automatic bootstrap of Vundle for new vim installs.
 
 If you have an interesting example, feel free to add a link to your config.
