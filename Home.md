@@ -62,6 +62,8 @@ function updatevim
 end
 ```
 
+If having the problem on Windows, making sure you run the commands using `cmd.exe` should help. Check that the `%ComSpec%` environment variable is set to `cmd.exe` and not a custom shell.
+
 <a name="faq5"/>
 #### Can't verify Git SSL
 
