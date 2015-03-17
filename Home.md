@@ -52,13 +52,16 @@ Vim will throw an error when running `BundleInstall!` if the default shell is no
 1. Add `set shell=bash` to your `.vimrc`.
 2. Set the `SHELL` environment variable to sh or bash before running `BundleInstall!`. 
 
-If using the fish shell, initial Vundle installation as well as updates can be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
+If using the fish shell, you can use the latter method for initial Vundle installation as well as updates by using the following command:
+
+    env SHELL=(which sh) vim +BundleInstall! +BundleClean +qall
+
+This can also be performed by creating the following function at `~/.config/fish/functions/updatevim.fish` and then running `updatevim` to install/update Vundle and its bundles:
 
 ```fish
 function updatevim
-    set SHELL (which sh)
+    set -lx SHELL (which sh)
     vim +BundleInstall! +BundleClean +qall
-    set SHELL (which fish)
 end
 ```
 
@@ -154,4 +157,3 @@ Until this bug is resolved (#430), this is a temporary note on how to fix. It se
 ## My Problem Isn't Here
 
 Before posting an issue, please search the repository using keywords relevant to your issue. If you find an old issue and it has the solution, please use it. If your issue is similar but not identical, open a new issue and we'll deal with figuring out if it is indeed a duplicate. Thank you for your patience.
-
