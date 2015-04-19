@@ -21,4 +21,5 @@
    * [mengbo/splite.vim](https://github.com/mengbo/splite.vim) - Splite config into lots of small files, each file only config one plugin.
    * [krisleech/turbo-vim](https://github.com/krisleech/turbo-vim/blob/master/bundles.vim) - Example of latest Vundle syntax, with automatic bootstrap of Vundle for new vim installs.
    * [k-vim](https://github.com/wklken/k-vim)
+
 If you have an interesting example, feel free to add a link to your config.
