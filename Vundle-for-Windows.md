@@ -59,6 +59,11 @@ By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`.
 
 To make these changes, open the cmd prompt or msysgit bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
 
+By default, the full installation of Vim (currently vim74) install it in  'C:\Program Files\Vim\' or 'C:\Program File (x86)\Vim\'.
+
+If you did the full installation, change %USERPROFILE% to 'C:\Program Files\Vim\' or 'C:\Program File (x86)\Vim\'.
+Make sure that you run 'cmd' as Administrator.
+
 ```
 cd %USERPROFILE%
 git clone https://github.com/gmarik/Vundle.vim.git vimfiles/bundle/Vundle.vim
@@ -76,8 +81,8 @@ call vundle#begin()
 into
 
 ```vim
-set rtp+=~/vimfiles/bundle/Vundle.vim/
-let path='~/vimfiles/bundle'
+set rtp+=./vimfiles/bundle/Vundle.vim/
+let path='./vimfiles/bundle'
 call vundle#begin(path)
 ```
 
