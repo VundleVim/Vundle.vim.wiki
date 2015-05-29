@@ -59,11 +59,6 @@ By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`.
 
 To make these changes, open the cmd prompt or msysgit bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
 
-By default, the full installation of Vim (currently vim74) install it in  'C:\Program Files\Vim\' or 'C:\Program File (x86)\Vim\'.
-
-If you did the full installation, change %USERPROFILE% to 'C:\Program Files\Vim\' or 'C:\Program File (x86)\Vim\'.
-Make sure that you run 'cmd' as Administrator.
-
 ```
 cd %USERPROFILE%
 git clone https://github.com/gmarik/Vundle.vim.git vimfiles/bundle/Vundle.vim
@@ -81,11 +76,24 @@ call vundle#begin()
 into
 
 ```vim
-set rtp+=./vimfiles/bundle/Vundle.vim/
-let path='./vimfiles/bundle'
+set rtp+=~/vimfiles/bundle/Vundle.vim/
+let path='~/vimfiles/bundle'
 call vundle#begin(path)
 ```
 
+Vundle by default install the plugin in ```C:\Users\%USERPROFILE%\.vim\bundle```. If you want to install the plugins in the same place you clone Vundle above, then change ```C:\Users\%USERPROFILE%\vimfiles\bundle\Vundle.vim\autoload\vundle.vim```.
+
+```vim
+let vundle#bundle_dir = expand('$HOME/.vim/bundle', 1)
+```
+
+into
+
+```vim
+let vundle#bundle_dir = expand('$HOME/vimfiles/bundle', 1)
+```
+
+ 
 Now return to the [quick start] and follow step 4 to continue using [Vundle]. If you run into any problems, see the [FAQ].
 
 ## Trailing slash issue
