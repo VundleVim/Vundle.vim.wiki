@@ -61,40 +61,13 @@ To make these changes, open the cmd prompt or msysgit bash and execute the follo
 
 ```
 cd %USERPROFILE%
-git clone https://github.com/gmarik/Vundle.vim.git vimfiles/bundle/Vundle.vim
+git clone https://github.com/gmarik/Vundle.vim.git %USERPROFILE%/.vim/bundle/Vundle.vim
 gvim _vimrc
 ```
 
-### Edit The Config For Windows
-From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file. Importantly, you must change the text below...
+From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file.
 
-```vim
-set rtp+=~/.vim/bundle/Vundle.vim/
-call vundle#begin()
-```
-
-into
-
-```vim
-set rtp+=~/vimfiles/bundle/Vundle.vim/
-let path='~/vimfiles/bundle'
-call vundle#begin(path)
-```
-
-Vundle by default install the plugin in ```C:\Users\%USERPROFILE%\.vim\bundle```. If you want to install the plugins in the same place you clone Vundle above, then change ```C:\Users\%USERPROFILE%\vimfiles\bundle\Vundle.vim\autoload\vundle.vim```.
-
-```vim
-let vundle#bundle_dir = expand('$HOME/.vim/bundle', 1)
-```
-
-into
-
-```vim
-let vundle#bundle_dir = expand('$HOME/vimfiles/bundle', 1)
-```
-
- 
-Now return to the [quick start] and follow step 4 to continue using [Vundle]. If you run into any problems, see the [FAQ].
+If you run into any problems, see the [FAQ].
 
 ## Trailing slash issue
 
