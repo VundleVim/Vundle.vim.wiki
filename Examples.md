@@ -22,5 +22,6 @@
    * [krisleech/turbo-vim](https://github.com/krisleech/turbo-vim/blob/master/bundles.vim) - Example of latest Vundle syntax, with automatic bootstrap of Vundle for new vim installs.
    * [k-vim](https://github.com/wklken/k-vim)
    * [axiaoxin/vim-settings](https://github.com/axiaoxin/vim-settings) Vimrc for Pythoners
+   * [jalcine/virmc](https://github.com/jalcine/vimrc/blob/master/home/.vim/plugin/00_plugins.vim) Using a plugin layout to handle configuration for Vim.
 
 If you have an interesting example, feel free to add a link to your config.
