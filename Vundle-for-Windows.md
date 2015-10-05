@@ -33,6 +33,7 @@ The easiest way is to create `curl.cmd` with [this content](https://gist.github.
 @rem Git installation root.
 @for /F "delims=" %%I in ("%~dp0..") do @set git_install_root=%%~fI
 @set PATH=%git_install_root%\bin;%git_install_root%\mingw\bin;%PATH%
+@rem !!!!!!! For 64bit msys-git, replace 'mingw' above with 'mingw64' !!!!!!!
 
 @if not exist "%HOME%" @set HOME=%HOMEDRIVE%%HOMEPATH%
 @if not exist "%HOME%" @set HOME=%USERPROFILE%
@@ -57,15 +58,19 @@ Features: Largefile NTLM SSL SSPI libz
 
 By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`. Since this isn't standard on Windows (you would have to enable hidden files) an alternative is to use _ files. That means instead of having a `.vimrc` file it will be a `_vimrc` in your home. Instead of `.vim`, we usually use a folder called `vimfiles`.
 
+Additionally, if you've set `%HOME%` environmental variable to some directory, that's the directory vim will search as `~/`, thus you have to put `_vimrc` file and `vimfiles` folder under the directory or remove `%HOME%` directory from environmental variable settings to use `%USERPROFILE%` as default.
+
 To make these changes, open the cmd prompt or msysgit bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
 
 ```
 cd %USERPROFILE%
-git clone https://github.com/gmarik/Vundle.vim.git %USERPROFILE%/.vim/bundle/Vundle.vim
+git clone https://github.com/gmarik/Vundle.vim.git %USERPROFILE%/vimfiles/bundle/Vundle.vim
 gvim _vimrc
 ```
 
 From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file.
+
+Go to line around 11 and change `set rtp+=~/.vim/bundle/Vundle.vim` to `set rtp+=~/vimfiles/bundle/Vundle.vim/` and `call vundle#begin()` to `call vundle#begin('~/vimfiles/').
 
 If you run into any problems, see the [FAQ].
 
