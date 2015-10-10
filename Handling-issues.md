@@ -2,12 +2,15 @@ The Vundle project is primarily maintained by the Vundle team. In addition volun
 
 Please see [Development Workflow](https://github.com/VundleVim/Vundle.vim/wiki/Development-Workflow) for details on how to contribute with development and fixes.
 
+## Posting an issue
+If you experience an issue or problem with Vundle, it is important that you make it as easy as possible for others to help you find a solution. There are some key-items you should go through, before posting an issue. Please follow these [guidelines for reporting ans issue](https://github.com/VundleVim/Vundle.vim/blob/master/CONTRIBUTING.md#issues).
+
 ## Handling and responding to issues
 There are a large number of incoming issues, where many of them are more user support than actual issue handling. The contribution of volunteers on answering on issues is greatly appreciated.
 
 ### Dealing with Issues
 
-1. try to reproduce the issue.
+1. Try to reproduce the issue.
 2. close it if it's a non-issue 
 3. close if it's a duplicate referring for the original issue
 4. decide whether it's a bug or feature or windows only issue
