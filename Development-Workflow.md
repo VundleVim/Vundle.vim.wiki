@@ -14,12 +14,13 @@ When branch `next` is merged into `master`:
  * *PATCH* is increased if the merge only includes bugfixes that don't change Vundle's externals.
  * *MINOR* is increased if the merge includes at least one new feature or some change to Vundle's externals, even if it is of an optional nature.
 
-## Dealing with Issues
+## Automated Testing
 
-1. try to reproduce the issue.
-2. close it if it's a non-issue 
-3. close if it's a duplicate referring for the original issue
-4. decide whether it's a bug or feature or windows only issue
-5. label it respectively
-6. notify others for feedback or review if needed.
-7. add yours...
+There is a beginning initiative for setting up automated testing for the Vundle project. Please see [#619](../issues/619)
+
+- [ ] Create TravisCI account for Vundle.
+- [ ] Define test criteria for Vundle.
+
+## Issues
+
+Described in [[Handling Issues|Handling-issues]].
