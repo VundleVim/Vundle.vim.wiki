@@ -9,6 +9,12 @@ let &runtimepath .= ',' . expand(vimDir . '/bundle/Vundle.vim')
 call vundle#rc(expand(vimDir . '/bundle'))
 ```
 
+## Startup Time Optimization
+Installing a log of plugins might slow down vim startup, and when it does, it is annoying. Locating which plugin effects the startup time significantly is the key to solve this issue. You can check out this project that automates the process of profiling the startup time, calculating the net sum of the time each plugin took during startup, then sorting them out (also generating a nice figure):
+
+https://www.github.com/hyiltiz/vim-plugins-profile
+
+
 ## Installing plugins in different and non standard places
 The function `vundle#rc` can take one optional string argument to change the default prefix where all the plugins are installed (the default is `~/.vim/bundle`). This way to change the location of your plugins is documented in the [help file](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L78-L80) and the README. This method will affect the location of *all* plugins. There is also the `name` option which is manly designed to resolve name conflicts between plugins (see the relevant [help section](https://github.com/gmarik/Vundle.vim/blob/master/doc/vundle.txt#L155-L167)).
 
