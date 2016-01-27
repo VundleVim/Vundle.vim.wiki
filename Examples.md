@@ -24,5 +24,6 @@
    * [axiaoxin/vim-settings](https://github.com/axiaoxin/vim-settings) Vimrc for Pythoners
    * [jalcine/virmc](https://github.com/jalcine/vimrc/blob/master/home/.vim/plugin/00_plugins.vim) Using a plugin layout to handle configuration for Vim.
    * [adilansari/dot_files/.vimrc](https://github.com/adilansari/dot_files/blob/master/vim/.vimrc) more pythonic vim.
+   * [Sukima's vimrc config](https://github.com/sukima/vimrc) - Example vimrc setup for use with [homeshick](https://github.com/andsens/homeshick) with graceful handling for environments where Vundle is not available.
 
 If you have an interesting example, feel free to add a link to your config.
