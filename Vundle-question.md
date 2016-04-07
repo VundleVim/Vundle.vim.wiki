@@ -13,7 +13,7 @@ Press ENTER or type command to continue
 
 I tried the following steps:
 1, relaunch vim
-2, run PluginInstall again
+2, run PluginInstall!
 
 But it does not work.
 What I should do to fix it?
