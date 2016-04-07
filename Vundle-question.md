@@ -17,3 +17,5 @@ I tried the following steps:
 
 But it does not work.
 What I should do to fix it?
+
+Please open a new issue. Wiki is not a good place to post issues. Thanks.
