@@ -1,5 +1,3 @@
-## FAQ
-
 #### Why is it required for Vundle to manage itself?
 
 To prevent `:BundleClean` (`:PluginClean`) from removing Vundle
