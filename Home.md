@@ -152,6 +152,11 @@ Until this bug is resolved (#430), this is a temporary note on how to fix. It se
 ```vim
 "call vundle#config#require(g:bundles)
 ```
+## `E484: Can't open file C:\Users\<userid>\AppData\Local\Temp\...` Error
+
+Under certain situations a Virus Checker or a Windows itself may prevent file creation in the Windows Temp folder located under the `%USERPROFILE%` folder. One possible solution might be to change the location of your `%TEMP%` and `%TMP%` variables to point elsewhere (perhaps C:\temp). To do this launch `Control Panel -> System -> Advanced system settings -> Environment Variables` and I change your `TMP` and `TEMP` variables from `%USERPROFILE%\AppData\Local\Temp` to `C:\temp` relaunched vim and then try your Vundle command that was previously failing with the `E484` error.
+
+For other solutions see [Issue 575](https://github.com/VundleVim/Vundle.vim/issues/575)
 
 <a name="issue"/>
 ## My Problem Isn't Here
