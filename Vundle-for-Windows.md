@@ -70,7 +70,16 @@ gvim _vimrc
 
 From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file.
 
-Go to line around 11 and change `set rtp+=~/.vim/bundle/Vundle.vim` to `set rtp+=$HOME/vimfiles/bundle/Vundle.vim/` and `call vundle#begin()` to `call vundle#begin('$USERPROFILE/vimfiles/bundle/')`.
+Go to line around 11 and change 
+```
+set rtp+=~/.vim/bundle/Vundle.vim
+call vundle#begin()
+``` 
+to 
+```
+set rtp+=$HOME/vimfiles/bundle/Vundle.vim/
+call vundle#begin('$USERPROFILE/vimfiles/bundle/')
+```
 
 If you run into any problems, see the [FAQ].
 
