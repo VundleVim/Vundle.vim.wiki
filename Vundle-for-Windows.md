@@ -64,7 +64,7 @@ To make these changes, open the cmd prompt or msysgit bash and execute the follo
 
 ```
 cd %USERPROFILE%
-git clone https://github.com/gmarik/Vundle.vim.git %USERPROFILE%/vimfiles/bundle/Vundle.vim
+git clone https://github.com/VundleVim/Vundle.vim.git %USERPROFILE%/vimfiles/bundle/Vundle.vim
 gvim _vimrc
 ```
 
@@ -90,12 +90,12 @@ The fix is simple; change it to:
 
     Bundle 'rstacruz/sparkup', {'rtp': 'vim'} 
 
-See [#193](https://github.com/gmarik/Vundle.vim/issues/193) for more details.
+See [#193](https://github.com/VundleVim/Vundle.vim/issues/193) for more details.
 
 
-[Vundle]:https://github.com/gmarik/Vundle.vim
-[FAQ]:https://github.com/gmarik/Vundle.vim/wiki
-[quick start]:https://github.com/gmarik/Vundle.vim#quick-start
+[Vundle]:https://github.com/VundleVim/Vundle.vim
+[FAQ]:https://github.com/VundleVim/Vundle.vim/wiki
+[quick start]:https://github.com/VundleVim/Vundle.vim#quick-start
 [Git]:http://git-scm.com
 [Curl]:http://curl.haxx.se
 [msysgit]:http://msysgit.github.io/
