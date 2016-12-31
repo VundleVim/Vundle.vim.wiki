@@ -1,0 +1,1 @@
+Common Vundle issues and their solutions
