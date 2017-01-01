@@ -28,7 +28,7 @@
    * [Square's maximum-awesome](https://github.com/square/maximum-awesome) - Config files for vim and tmux, lovingly tended by a small subculture of peace-loving hippies. Built for Mac OS X.
    * [Pivotal's vim-config](https://github.com/pivotal/vim-config)
    * [mzlogin/config-files](https://github.com/mzlogin/config-files)
-   * [jaywcjlove/vim-web](https://github.com/jaywcjlove/vim-web)
+   * [jaywcjlove/vim-web](https://github.com/jaywcjlove/vim-web) Web development
 
 
 If you have an interesting example, feel free to add a link to your config.
