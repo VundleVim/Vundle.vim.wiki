@@ -29,6 +29,7 @@
    * [Pivotal's vim-config](https://github.com/pivotal/vim-config)
    * [mzlogin/config-files](https://github.com/mzlogin/config-files)
    * [jaywcjlove/vim-web](https://github.com/jaywcjlove/vim-web) Web development
+   * [ragavendra/vim_tmux](https://github.com/ragavendra/vim_tmux) Config files and instructions for Ruby development using vim and tmux
 
 
 If you have an interesting example, feel free to add a link to your config.
