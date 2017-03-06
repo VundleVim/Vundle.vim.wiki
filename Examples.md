@@ -30,6 +30,7 @@
    * [mzlogin/config-files](https://github.com/mzlogin/config-files)
    * [jaywcjlove/vim-web](https://github.com/jaywcjlove/vim-web) Web development
    * [ragavendra/vim_tmux](https://github.com/ragavendra/vim_tmux) Config files and instructions for Ruby development using vim and tmux
+   * [webastien-vim](https://github.com/webastien/vim) web/PHP, almost all the config in a plugin managed by Vundle (Mac / Linux)
 
 
 If you have an interesting example, feel free to add a link to your config.
