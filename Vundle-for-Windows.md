@@ -4,71 +4,77 @@
 
 ### Git on Windows
 
-Thanks to [msysgit] installation is trivial:
+You can install [Git][msysgit] and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download [msysgit installer]
-2. run downloaded installer and follow instructions
+1. Download the [Git for Windows installer][msysgit]
+2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
-    ![add git to PATH](https://lh6.googleusercontent.com/_SriKiRB4s00/TaJ0MBL7HwI/AAAAAAAAHN0/THGn03fvNkg/msysgit.png)
+    ![add git to PATH][msysgit installer pic]
+
 
 After installation try running `git --version` within _command prompt_ (press Win-R,  type `cmd`, press Enter) to make sure all good:
 
 ```
 C:\> git --version
-git version 1.7.4.msysgit.0
+git version 2.12.2.windows.2
 ```
 
 ### Curl on Windows
 
-Installing Curl on Windows is easy as [Curl] is bundled with [msysgit]!
-But before it can be used with [Vundle] it's required make `curl` run in _command prompt_.
-The easiest way is to create `curl.cmd` with [this content](https://gist.github.com/912993)
+Curl is no longer installed with the Git for Windows installer. But you can download it from the [cURL downloads] page.
 
-```
-@rem Do not use "echo off" to not affect any child calls.
-@setlocal
+Before it can be used with [Vundle] it's required make `curl` run in _command prompt_.
 
-@rem Get the abolute path to the parent directory, which is assumed to be the
-@rem Git installation root.
-@for /F "delims=" %%I in ("%~dp0..") do @set git_install_root=%%~fI
-@set PATH=%git_install_root%\bin;%git_install_root%\mingw\bin;%git_install_root%\mingw64\bin;%PATH%
-@rem !!!!!!! For 64bit msysgit, replace 'mingw' above with 'mingw64' !!!!!!!
-
-@if not exist "%HOME%" @set HOME=%HOMEDRIVE%%HOMEPATH%
-@if not exist "%HOME%" @set HOME=%USERPROFILE%
-
-@curl.exe %*
-```
-
-And copy it to `C:\Program Files\Git\cmd\curl.cmd`, assuming [msysgit] was installed to `c:\Program Files\Git`
-
-to verify all good, run:
+Extract the download and then make sure that you add the installed location to the `PATH`. A typical installation would be to extract the downloaded file and move the directory to `C:\Program Files\curl`. Then you can add `C:\Program Files\curl\bin` to the `PATH`
 
 ```
 C:\> curl --version
-curl 7.21.1 (i686-pc-mingw32) libcurl/7.21.1 OpenSSL/0.9.8k zlib/1.2.3
-Protocols: dict file ftp ftps http https imap imaps ldap ldaps pop3 pop3s rtsp smtp smtps telnet tftp
-Features: Largefile NTLM SSL SSPI libz
+curl 7.53.1 (x86_64-pc-win32) libcurl/7.53.1 OpenSSL/1.1.0e zlib/1.2.11 WinIDN libssh2/1.8.0 nghttp2/1.21.0
+Protocols: dict file ftp ftps gopher http https imap imaps ldap ldaps pop3 pop3s rtsp scp sftp smtp smtps telnet tftp
+Features: AsynchDNS IDN IPv6 Largefile SSPI Kerberos SPNEGO NTLM SSL libz TLS-SRP HTTP2 HTTPS-proxy
+```
+### Chocolatey 
+
+If you have [Chocolatey for Windows][chocolatey] installed then you can get Msysgit and Curl installed with two commands (running as administrator) in either DOS or Powershell:
+
+```
+C:\> choco install -y git
+C:\> choco install -y curl
+```
+
+This should handle all the `PATH` configuration, but you will need to close and reopen your command prompt for it to work.
+
+You can verify everything is correctly installed by opening a new command prompt and running:
+
+```
+C:\> git --version
+git version 2.12.2.windows.2
+C:\> curl --version
+curl 7.52.1 (x86_64-w64-mingw32) libcurl/7.52.1 WinSSL zlib/1.2.8 WinIDN libssh2/1.7.0_DEV
+Protocols: dict file ftp ftps gopher http https imap imaps ldap ldaps pop3 pop3s rtsp scp sftp smtp smtps telnet tftp
+Features: IDN IPv6 Largefile SSPI Kerberos SPNEGO NTLM SSL libz
 ```
 
 ## Vundle on Windows
 
 ### Different File Names
 
-By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`. Since this isn't standard on Windows (you would have to enable hidden files) an alternative is to use _ files. That means instead of having a `.vimrc` file it will be a `_vimrc` in your home. Instead of `.vim`, we usually use a folder called `vimfiles`.
+By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`. This doesn't work perfectly on Windows as the files aren't hidden, but `.gitignore` files are used in the same manner fairly commonly. You could for example change `.vimrc` to `_vimrc` and `.vim` to `vimfiles` - this would then require a change to the example vimrc below. 
 
-Additionally, if you've set `%HOME%` environmental variable to some directory, that's the directory vim will search as `~/`, thus you have to put `_vimrc` file and `vimfiles` folder under the directory or remove `%HOME%` from environmental variable settings to use `%USERPROFILE%` as default.
+If you don't make these changes you *should* now be done with the pre-requisites and can go back to the main [Vundle README][Vundle] and make the required vimrc changes.
 
-To make these changes, open the cmd prompt or msysgit bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
+Additionally, if you've set `%HOME%` environmental variable to some directory, that's the directory vim will search as `~/`, thus you have to put `.vimrc` file and `~/.vim` folder under the directory or remove `%HOME%` from environmental variable settings to use `%USERPROFILE%` as default.
+
+If you've renamed the `.vimrc` and `.vim` names, open the cmd prompt or git bash and execute the following lines. If you do not have gvim on your path, use vim instead. 
 
 ```
 cd %USERPROFILE%
-git clone https://github.com/VundleVim/Vundle.vim.git %USERPROFILE%/vimfiles/bundle/Vundle.vim
-gvim _vimrc
+git clone https://github.com/VundleVim/Vundle.vim.git %USERPROFILE%/.vim/bundle/Vundle.vim
+gvim .vimrc
 ```
 
-From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `_vimrc` file.
+From here, go to step 3 in the [quick start] and copy the sample config of [Vundle] into the `.vimrc` file.
 
 Go to line around 11 and change 
 ```
@@ -96,10 +102,13 @@ See [#193](https://github.com/VundleVim/Vundle.vim/issues/193) for more details.
 [Vundle]:https://github.com/VundleVim/Vundle.vim
 [FAQ]:https://github.com/VundleVim/Vundle.vim/wiki
 [quick start]:https://github.com/VundleVim/Vundle.vim#quick-start
-[Git]:http://git-scm.com
-[Curl]:http://curl.haxx.se
-[msysgit]:http://msysgit.github.io/
-[msysgit installer]:https://github.com/msysgit/msysgit/releases/download/Git-1.9.2-preview20140411/Git-1.9.2-preview20140411.exe
+[Git]:https://git-scm.com
+[Curl]:https://curl.haxx.se
+[msysgit]:https://git-for-windows.github.io/
+[msysgit installer]:https://github.com/git-for-windows/git/releases/download/v2.12.2.windows.2/Git-2.12.2.2-64-bit.exe
+[msysgit installer pic]:https://i.imgur.com/zZ10icf.png
+[chocolatey]:https://chocolatey.org
+[curl downloads]: https://curl.haxx.se/download.html#Win64
 
 ## `E484: Can't open file C:\Users\<userid>\AppData\Local\Temp\...` Error
 
