@@ -6,6 +6,7 @@
 |    [How do I stop plugins changing indentation?](#faq3)    |   [I don't use a POSIX Shell (i.e. Bash/Sh)](#faq4)  |
 |                [Can't verify Git SSL](#faq5)               |   [Vundle can't find my plugin/colorscheme](#faq6)   |
 | [How do I set the path Vundle installs plugins to?](#faq7) |          [Swap File Can't Be Created](#faq8)         |
+| [Plugin* commands trigger an error](#faq9)                 |                                                      |
 
 |          [Mac OSX Problems](#mac)         |              [Windows Problems](#win)             |
 | :---------------------------------------: | :-----------------------------------------------: |
@@ -121,6 +122,32 @@ On Windows in particular, you can tell Vim to write to the AppData user folder w
     set directory=.,$TEMP
 
 To read up more on the swap file, see `:help swap`. If you don't want the feature, you can put `set noswapfile` in your `.vimrc` to disable.
+
+
+<a name="faq9"/>
+
+#### Plugin* commands trigger an error
+
+When you call for example `:PluginList` or `:PluginInstall` an error is triggered :
+```error
+Error detected while processing function vundle#installer#list[2]..vundle#scripts#view:
+line 15:W10: Warning: Changing a readonly file
+```
+
+To solve the error you have to edit your .vimrc as follow : 
+Find view managment, it should be similar as : 
+```vim
+au BufWinLeave ?* mkview
+au BufWinEnter ?* silent loadview
+```
+
+A view may not be created when editing a non existing (named) file, then you can check for it like this :
+
+```vim
+autocmd! BufWinLeave,BufWritePost,BufLeave,WinLeave ?* if !empty(glob(expand('%:p'))) | mkview | endif
+autocmd! BufWinEnter ?* if !empty(glob(expand('%:p'))) | silent loadview | endif
+```
+
 
 <a name="mac"/>
 
