@@ -83,8 +83,8 @@ call vundle#begin()
 ``` 
 to 
 ```
-set rtp+=$HOME/vimfiles/bundle/Vundle.vim/
-call vundle#begin('$HOME/vimfiles/bundle/')
+set rtp+=$HOME/.vim/bundle/Vundle.vim/
+call vundle#begin('$HOME/.vim/bundle/')
 ```
 
 If you run into any problems, see the [FAQ].
