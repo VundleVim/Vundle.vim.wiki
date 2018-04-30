@@ -4,7 +4,7 @@
    * [vimified - Ultimate, kick-ass VIM configuration on top of Vundle](https://github.com/zaiste/vimified)
    * [ivim - Vim Distribution of Xiao-Ou Zhang Using Vundle](https://github.com/kepbod/ivim)
    * [fisa-vim-config](https://github.com/fisadev/fisa-vim-config) - lot of python, autocompletition, fuzzy finder, class browser, debugger, ...
-   * [moshen's vim config](https://github.com/moshen/vimconfig) - relatively simple vundle config with a more robust setup script
+   * [moshen's vim config](https://github.com/moshen/vimconfig/tree/d081f157b1c404ba871b943d918e4615b04d1fc0) - relatively simple vundle config with a more robust setup script
    * [dd-vim DD Vim Configuration](https://github.com/ddellaquila/dd-vim) - a good starting point to make your own Vim configuration
    * [dotvim](https://github.com/dotphiles/dotvim) - Drop in vim configuration
    * [Sibin's vimrc](http://pastebin.com/embed_iframe.php?i=C9fUE0M3) - Uses the environment variable $VIM, making it more portable. The other examples (i.e. above) weren't working on the Windows machine I use.
