@@ -10,7 +10,7 @@ call vundle#rc(expand(vimDir . '/bundle'))
 ```
 
 ## Startup Time Optimization
-Installing a log of plugins might slow down vim startup, and when it does, it is annoying. Locating which plugin effects the startup time significantly is the key to solve this issue. You can check out this project that automates the process of profiling the startup time, calculating the net sum of the time each plugin took during startup, then sorting them out (also generating a nice figure):
+Installing a lot of plugins might slow down vim startup, and when it does, it is annoying. Locating which plugin effects the startup time significantly is the key to solve this issue. You can check out this project that automates the process of profiling the startup time, calculating the net sum of the time each plugin took during startup, then sorting them out (also generating a nice figure):
 
 https://www.github.com/hyiltiz/vim-plugins-profile
 
