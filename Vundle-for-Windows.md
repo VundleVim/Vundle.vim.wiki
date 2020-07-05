@@ -22,7 +22,9 @@ git version 2.12.2.windows.2
 
 ### Curl on Windows
 
-Curl is no longer installed with the Git for Windows installer. But you can download it from the [cURL downloads] page.
+Curl is no longer installed with the Git for Windows installer.  However, [Windows 10 now ships with Curl](https://stackoverflow.com/questions/9507353/how-do-i-install-and-use-curl-on-windows)
+
+For older versions of windows, you can download it from the [cURL downloads] page.
 
 Before it can be used with [Vundle] it's required make `curl` run in _command prompt_.
 
@@ -58,9 +60,39 @@ Features: IDN IPv6 Largefile SSPI Kerberos SPNEGO NTLM SSL libz
 
 ## Vundle on Windows
 
-### Different File Names
+### Modern Windows Gvim Install
 
-By default, Vim on Windows will still look for `.vimrc` and install to `~/.vim`. This doesn't work perfectly on Windows as the files aren't hidden, but `.gitignore` files are used in the same manner fairly commonly. You could for example change `.vimrc` to `_vimrc` and `.vim` to `vimfiles` - this would then require a change to the example vimrc below. 
+The [official version of Gvim on windows](https://www.vim.org/download.php) by default looks for `_vimrc` instead of `.vimrc` and `~/vimfiles` instead of `~/.vim`.  It also understands `~` as the home directory.  You only need to tell it to convert to unix-style path separators (`shellslash`).  Therefore, once you have git for windows, you simply run `git clone https://github.com/VundleVim/Vundle.vim.git ~/vimfiles/bundle/Vundle.vim`, and add the following to the beginning of your your `~/_vimrc` (`_vimrc` in your Windows Home directory, also `~/_vimrc` from the git bash prompt):
+```
+filetype off
+set shellslash
+set rtp+=~/vimfiles/bundle/Vundle.vim
+call vundle#begin('~/vimfiles/bundle')
+" let Vundle manage Vundle, required
+Plugin 'VundleVim/Vundle.vim'
+Plugin 'benjifisher/matchit.zip'
+Plugin 'jmfranck/myvimlatex'
+Plugin 'plasticboy/vim-markdown'
+Plugin 'tpope/vim-surround'
+" All of your Plugins must be added before the following line
+call vundle#end()            " required
+filetype plugin indent on    " required
+" To ignore plugin indent changes, instead use:
+"filetype plugin on
+"
+" Brief help
+" :PluginList       - lists configured plugins
+" :PluginInstall    - installs plugins; append `!` to update or just :PluginUpdate
+" :PluginSearch foo - searches for foo; append `!` to refresh local cache
+" :PluginClean      - confirms removal of unused plugins; append `!` to auto-approve removal
+"
+" see :h vundle for more details or wiki for FAQ
+" Put your non-Plugin stuff after this line
+```
+
+### Older versions of Gvim and Different File Names
+
+By default, older versions of Vim on Windows will still look for `.vimrc` and install to `~/.vim`. This doesn't work perfectly on Windows as the files aren't hidden, but `.gitignore` files are used in the same manner fairly commonly. You could for example change `.vimrc` to `_vimrc` and `.vim` to `vimfiles` - this would then require a change to the example vimrc below. 
 
 If you don't make these changes you *should* now be done with the pre-requisites and can go back to the main [Vundle README][Vundle] and make the required vimrc changes.
 
