@@ -20,6 +20,8 @@ C:\> git --version
 git version 2.12.2.windows.2
 ```
 
+If you have recently installed Gvim on a Windows 10 machine, you can typically [skip ahead..](https://github.com/VundleVim/Vundle.vim/wiki/Vundle-for-Windows#modern-windows-gvim-install)
+
 ### Curl on Windows
 
 Curl is no longer installed with the Git for Windows installer.  However, [Windows 10 now ships with Curl](https://stackoverflow.com/questions/9507353/how-do-i-install-and-use-curl-on-windows)
