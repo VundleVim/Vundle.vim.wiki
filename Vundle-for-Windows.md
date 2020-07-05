@@ -70,10 +70,7 @@ set rtp+=~/vimfiles/bundle/Vundle.vim
 call vundle#begin('~/vimfiles/bundle')
 " let Vundle manage Vundle, required
 Plugin 'VundleVim/Vundle.vim'
-Plugin 'benjifisher/matchit.zip'
-Plugin 'jmfranck/myvimlatex'
-Plugin 'plasticboy/vim-markdown'
-Plugin 'tpope/vim-surround'
+
 " All of your Plugins must be added before the following line
 call vundle#end()            " required
 filetype plugin indent on    " required
