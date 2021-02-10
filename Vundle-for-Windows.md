@@ -64,7 +64,7 @@ Features: IDN IPv6 Largefile SSPI Kerberos SPNEGO NTLM SSL libz
 
 ### Modern Windows Gvim Install
 
-The [official version of Gvim on windows](https://www.vim.org/download.php) by default looks for `_vimrc` instead of `.vimrc` and `~/vimfiles` instead of `~/.vim`.  It also understands `~` as the home directory.  You only need to tell it to convert to unix-style path separators (`shellslash`).  Therefore, once you have git for windows, you simply run `git clone https://github.com/VundleVim/Vundle.vim.git ~/vimfiles/bundle/Vundle.vim`, and add the following to the beginning of your your `~/_vimrc` (`_vimrc` in your Windows Home directory, also `~/_vimrc` from the git bash prompt):
+The [official version of Gvim on windows](https://www.vim.org/download.php) by default looks for `_vimrc` instead of `.vimrc` and `~/vimfiles` instead of `~/.vim`.  It also understands `~` as the home directory.  You only need to tell it to convert to unix-style path separators (`shellslash`).  Therefore, once you have git for windows, you simply run `git clone https://github.com/VundleVim/Vundle.vim.git ~/vimfiles/bundle/Vundle.vim`, and add the following to the beginning of your `~/_vimrc` (`_vimrc` in your Windows Home directory, also `~/_vimrc` from the git bash prompt):
 ```
 filetype off
 set shellslash
