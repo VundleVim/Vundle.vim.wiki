@@ -4,9 +4,9 @@
 
 ### Git on Windows
 
-You can install [Git][msysgit] and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
+You can install [Git](https://linkify.me/5hYX4th) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download the [Git for Windows installer](https://linkify.me/7QvKxl7)
+1. Download the [Git for Windows installer](https://linkify.me/5hYX4th)
 2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
