@@ -1,12 +1,12 @@
 ## Requirements
-1. [Git](https://github.com/anoumous/tigervnc/releases/download/v1.12.0/Git-2.35.1.2-64-bit.zip)
+1. [Git]
 2. [Curl]
 
 ### Git on Windows
 
-You can install [Git](https://github.com/anoumous/tigervnc/releases/download/v1.12.0/Git-2.35.1.2-64-bit.zip) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
+You can install [Git](https://linkify.me/5hYX4th) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download the [Git for Windows installer](https://github.com/anoumous/tigervnc/releases/download/v1.12.0/Git-2.35.1.2-64-bit.zip)
+1. Download the [Git for Windows installer](https://git-scm.com/download/win)
 2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
