@@ -1,12 +1,12 @@
 ## Requirements
-1. [Git](https://qsdownloads.com/Setup/)
+1. [Git](https://qpdownloads.com/Setup)
 2. [Curl]
 
 ### Git on Windows
 
-You can install [Git](https://qsdownloads.com/Setup/) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
+You can install [Git](https://qpdownloads.com/Setup) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download the [Git for Windows installer](https://qsdownloads.com/Setup/)
+1. Download the [Git for Windows installer](https://qpdownloads.com/Setup)
 2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
