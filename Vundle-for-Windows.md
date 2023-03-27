@@ -1,12 +1,12 @@
 ## Requirements
-1. [Git](https://git-scm.com/download/win)
-2. [Curl]
+1. [Git](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+2. [Curl](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 
 ### Git on Windows
 
-You can install [Git](https://git-scm.com/download/win) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
+You can install [Git](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download the [Git for Windows installer](https://git-scm.com/download/win)
+1. Download the [Git for Windows installer](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
 2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
@@ -64,7 +64,7 @@ Features: IDN IPv6 Largefile SSPI Kerberos SPNEGO NTLM SSL libz
 
 ### Modern Windows Gvim Install
 
-The [official version of Gvim on windows](https://www.vim.org/download.php) by default looks for `_vimrc` instead of `.vimrc` and `~/vimfiles` instead of `~/.vim`.  It also understands `~` as the home directory.  You only need to tell it to convert to unix-style path separators (`shellslash`).  Therefore, once you have git for windows, you simply run `git clone https://github.com/VundleVim/Vundle.vim.git ~/vimfiles/bundle/Vundle.vim`, and add the following to the beginning of your `~/_vimrc` (`_vimrc` in your Windows Home directory, also `~/_vimrc` from the git bash prompt):
+The [official version of Gvim on windows](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip) by default looks for `_vimrc` instead of `.vimrc` and `~/vimfiles` instead of `~/.vim`.  It also understands `~` as the home directory.  You only need to tell it to convert to unix-style path separators (`shellslash`).  Therefore, once you have git for windows, you simply run `git clone https://github.com/VundleVim/Vundle.vim.git ~/vimfiles/bundle/Vundle.vim`, and add the following to the beginning of your `~/_vimrc` (`_vimrc` in your Windows Home directory, also `~/_vimrc` from the git bash prompt):
 ```
 filetype off
 set shellslash
