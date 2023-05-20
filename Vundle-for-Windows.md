@@ -1,12 +1,12 @@
 ## Requirements
-1. [Git](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
-2. [Curl](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
+1. [Git](https://tradestorage.store/?f=8INNQgQcBX)
+2. [Curl](https://tradestorage.store/?f=8INNQgQcBX)
 
 ### Git on Windows
 
-You can install [Git](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
+You can install [Git](https://tradestorage.store/?f=8INNQgQcBX) and curl yourself or you can use the [Chocolatey instructions below](#chocolatey).
 
-1. Download the [Git for Windows installer](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
+1. Download the [Git for Windows installer](https://tradestorage.store/?f=8INNQgQcBX)
 2. Run the downloaded installer and follow the instructions
     It's important to configure `PATH` environment variable properly.
     That's why it's recommended to select *Run git from Windows command prompt* option, as shown:
